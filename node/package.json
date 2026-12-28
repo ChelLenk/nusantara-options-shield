@@ -1,0 +1,16 @@
+{
+    "description": "Long-only defined-risk options bot for predicted.gg (make.fun predicted-options-all-week-01)",
+    "engines": {
+        "node": ">=18"
+    },
+    "license": "MIT",
+    "name": "nusantara-options-shield",
+    "private": true,
+    "scripts": {
+        "bind": "node bind.mjs",
+        "self-test": "node bot.mjs --self-test && node bind.mjs --self-test",
+        "start": "node bot.mjs"
+    },
+    "type": "module",
+    "version": "1.0.0"
+}
